@@ -1,0 +1,34 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+/coverage
+
+# production
+build
+
+# IDEs and editors
+.idea
+.vscode
+
+.aptos
+.coverage_map.mvcov
+.trace
+smr_public_key.json
+smr_secret_key.pem
+core/supra_history
+core/supra_node_logs/
+router/supra_history
+router/supra_node_logs/
+sh_scripts/supra_history
+sh_scripts/supra_node_logs/
+supra_history
+supra_node_logs/
+aptos_extensions/supra_node_logs
+stablecoin/supra_node_logs
+aptos_extensions/build
+stablecoin/build
+aptos_extensions/smr_secret_key.pem
+stablecoin/smr_secret_key.pem
+aptos_extensions/smr_public_key.json
+stablecoin/smr_public_key.json
+aptos_extensions/application.json
+stablecoin/application.json
